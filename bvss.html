@@ -1,0 +1,538 @@
+<!--
+Project: Broad Vision Security Solutions — Minimal, modern, responsive informational business website
+Files included (below):
+- index.html
+- about.html
+- services.html
+- contact.html
+- assets/css/style.css
+- assets/js/script.js
+
+Instructions:
+1) Copy the files into a folder named `website` keeping the paths.
+2) Replace the Web3Forms ACCESS_KEY in contact form with your key or configure your own form handler.
+3) Add your logo at `assets/img/logo.png` or update the <img> srcs.
+4) To deploy: Upload the `website` folder to AWS Amplify (or any static host like Netlify/Vercel).
+
+-->
+
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Broad Vision Security Solutions — CCTV | Intercom | Fire Alarms | AMC</title>
+  <meta name="description" content="Broad Vision Security Solutions — CCTV installations, intercoms, video door phones, fire alarms, reselling & AMC. 13+ years, 500+ clients across Mumbai & Navi Mumbai.">
+  <link rel="shortcut icon" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-placeholder.png" alt="Broad Vision Security" class="logo">
+        <span class="brand-text">Broad Vision Security Solutions</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Trusted security systems — installation, reselling & AMC</h1>
+          <p class="lead">13+ years of experience • 500+ satisfied clients • Government & commercial projects across Mumbai & Navi Mumbai.</p>
+
+          <div class="hero-cta">
+            <a class="btn primary" href="contact.html">Get a Free Quote</a>
+            <a class="btn ghost" href="services.html">Our Services</a>
+          </div>
+
+          <ul class="quick-stats">
+            <li><strong>13+</strong> Years</li>
+            <li><strong>500+</strong> Clients</li>
+            <li><strong>Govt.</strong> Projects</li>
+          </ul>
+        </div>
+
+        <div class="hero-image">
+          <img src="assets/img/hero-security.jpg" alt="Security solutions" />
+        </div>
+      </div>
+    </section>
+
+    <section class="why container">
+      <h2>Why choose Broad Vision?</h2>
+      <div class="features-grid">
+        <article class="feature">
+          <h3>End-to-end Solutions</h3>
+          <p>From consultancy to installation and AMC — we handle the entire lifecycle with certified technicians.</p>
+        </article>
+        <article class="feature">
+          <h3>Government-grade Delivery</h3>
+          <p>Experienced in delivering projects for government and institutional clients with strict compliance.</p>
+        </article>
+        <article class="feature">
+          <h3>Local Support</h3>
+          <p>Based in Mumbai & Navi Mumbai — fast on-site support and preventive maintenance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="services-preview container">
+      <h2>Our Core Services</h2>
+      <div class="services-grid">
+        <article class="svc">
+          <h4>CCTV Systems</h4>
+          <p>Design, supply & install IP/analog CCTV systems for homes, offices and large campuses.</p>
+        </article>
+        <article class="svc">
+          <h4>Intercoms & Video Door Phones</h4>
+          <p>Secure intercom solutions with modern video door phones and access control integrations.</p>
+        </article>
+        <article class="svc">
+          <h4>Fire Alarm Systems</h4>
+          <p>Reliable detection and alarm systems meeting regulatory standards for safety.</p>
+        </article>
+        <article class="svc">
+          <h4>Reselling & AMC</h4>
+          <p>Authorized reselling of hardware and long-term AMC contracts for peace of mind.</p>
+        </article>
+      </div>
+      <p class="small-note">Want the full list? Visit the <a href="services.html">Services page</a>.</p>
+    </section>
+
+    <section class="testimonials container">
+      <h2>Trusted by</h2>
+      <div class="trusted-logos">
+        <div class="logo-item">Govt. Projects</div>
+        <div class="logo-item">Commercial Installations</div>
+        <div class="logo-item">Residential Contractors</div>
+      </div>
+    </section>
+
+    <section class="contact-cta container">
+      <div class="contact-cta-inner">
+        <h3>Ready to secure your premises?</h3>
+        <p>Request a site visit or get a free quote from our experts.</p>
+        <div class="contact-actions">
+          <a class="btn primary" href="contact.html">Get a Free Quote</a>
+          <a class="btn ghost" href="tel:+919920879301">Call: 9920879301</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Broad Vision Security Solutions</h4>
+        <p>Installation, reselling & AMC for CCTV, intercoms, video door phones and fire alarms.</p>
+        <p>Serving Mumbai & Navi Mumbai</p>
+      </div>
+
+      <div>
+        <h5>Contact</h5>
+        <p>Phone: <a href="tel:+919920879301">9920879301</a></p>
+        <p>Email: <a href="mailto:broadvisionsecuritysolutions@gmail.com">broadvisionsecuritysolutions@gmail.com</a></p>
+      </div>
+
+      <div>
+        <h5>Quick Links</h5>
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© <span id="year"></span> Broad Vision Security Solutions • GST & business details available on request.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a class="whatsapp-fab" href="https://wa.me/919920879301" target="_blank" aria-label="Message on WhatsApp">💬</a>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+
+
+<!-- FILE: about.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About — Broad Vision Security Solutions</title>
+  <meta name="description" content="About Broad Vision Security Solutions — 13+ years experience in CCTV, intercoms, fire alarms, AMC and government projects in Mumbai.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-placeholder.png" alt="logo" class="logo">
+        <span class="brand-text">Broad Vision Security Solutions</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about-hero">
+      <h1>About Broad Vision Security Solutions</h1>
+      <p class="lead">With 13+ years in the security business, we deliver reliable CCTV, intercom and fire alarm systems — tailored for both commercial and residential clients.</p>
+    </section>
+
+    <section class="history">
+      <h2>Our Story</h2>
+      <p>Founded over a decade ago, Broad Vision has completed 500+ projects across Mumbai & Navi Mumbai including numerous government tenders and institutional installations. We combine technical expertise with on-ground support to ensure long-term reliability.</p>
+    </section>
+
+    <section class="values">
+      <h2>What we stand for</h2>
+      <ul>
+        <li>Quality hardware & certified technicians</li>
+        <li>Transparent pricing & documented AMC</li>
+        <li>Fast local support and preventive maintenance</li>
+      </ul>
+    </section>
+
+    <section class="team">
+      <h2>Our Team</h2>
+      <p>Experienced engineers, certified installers and dedicated support staff who handle everything from site surveys to commissioning and maintenance.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer small">
+    <div class="container footer-grid">
+      <div>
+        <h4>Broad Vision Security Solutions</h4>
+        <p>Serving Mumbai & Navi Mumbai</p>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <p>Phone: <a href="tel:+919920879301">9920879301</a></p>
+        <p>Email: <a href="mailto:broadvisionsecuritysolutions@gmail.com">broadvisionsecuritysolutions@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <a class="whatsapp-fab" href="https://wa.me/919920879301" target="_blank" aria-label="Message on WhatsApp">💬</a>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+
+
+<!-- FILE: services.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Services — Broad Vision Security Solutions</title>
+  <meta name="description" content="Services: CCTV installation, intercoms, video door phones, fire alarm installation, reselling, AMC.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-placeholder.png" alt="logo" class="logo">
+        <span class="brand-text">Broad Vision Security Solutions</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Our Services</h1>
+    <p class="lead">We provide complete security solutions — design, supply, installation and AMC for the following:</p>
+
+    <section class="service-list">
+      <article>
+        <h3>CCTV Systems</h3>
+        <p>IP & analog cameras, NVR/DVR systems, remote monitoring setups and integration with access control.</p>
+      </article>
+
+      <article>
+        <h3>Intercoms & Video Door Phones</h3>
+        <p>Wired and wireless intercoms, secure video door phones for residential buildings and commercial sites.</p>
+      </article>
+
+      <article>
+        <h3>Fire Alarm Systems</h3>
+        <p>Addressable and conventional fire detection systems with panels, detectors and alarm infrastructure.</p>
+      </article>
+
+      <article>
+        <h3>Reselling</h3>
+        <p>Authorized hardware reselling from reputed brands. We recommend and supply best-fit products per budget.</p>
+      </article>
+
+      <article>
+        <h3>AMC & Maintenance</h3>
+        <p>Scheduled preventive maintenance and quick-response service contracts to keep systems healthy.</p>
+      </article>
+
+    </section>
+
+    <section class="cta">
+      <p>Want a tailored solution? <a href="contact.html">Get a free site survey & quote</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer small">
+    <div class="container footer-grid">
+      <div>
+        <h4>Broad Vision Security Solutions</h4>
+        <p>Serving Mumbai & Navi Mumbai</p>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <p>Phone: <a href="tel:+919920879301">9920879301</a></p>
+        <p>Email: <a href="mailto:broadvisionsecuritysolutions@gmail.com">broadvisionsecuritysolutions@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <a class="whatsapp-fab" href="https://wa.me/919920879301" target="_blank" aria-label="Message on WhatsApp">💬</a>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+
+
+<!-- FILE: contact.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Broad Vision Security Solutions</title>
+  <meta name="description" content="Contact Broad Vision Security Solutions — call or message for CCTV, intercoms, fire alarms and AMC in Mumbai.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-placeholder.png" alt="logo" class="logo">
+        <span class="brand-text">Broad Vision Security Solutions</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contact Us</h1>
+    <p class="lead">Call or message us to request a site survey, quote or AMC details.</p>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Call / WhatsApp</h3>
+        <p><a href="tel:+919920879301">9920879301</a></p>
+        <p><a href="https://wa.me/919920879301" target="_blank">Message on WhatsApp</a></p>
+
+        <h4>Address</h4>
+        <p>Mumbai & Navi Mumbai (service area)</p>
+
+        <h4>Email</h4>
+        <p><a href="mailto:broadvisionsecuritysolutions@gmail.com">broadvisionsecuritysolutions@gmail.com</a></p>
+      </div>
+
+      <div class="contact-form">
+        <h3>Request a Quote</h3>
+        <!-- Replace ACCESS_KEY with your Web3Forms or other form handler key -->
+        <form id="quoteForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="REPLACE_WITH_YOUR_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New lead from website">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            <span>Phone</span>
+            <input type="tel" name="phone" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email">
+          </label>
+          <label>
+            <span>Message / Requirements</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn primary">Send Request</button>
+          <p class="form-note">We'll respond within 24 hours. Or call <a href="tel:+919920879301">9920879301</a></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer small">
+    <div class="container footer-grid">
+      <div>
+        <h4>Broad Vision Security Solutions</h4>
+        <p>Serving Mumbai & Navi Mumbai</p>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <p>Phone: <a href="tel:+919920879301">9920879301</a></p>
+        <p>Email: <a href="mailto:broadvisionsecuritysolutions@gmail.com">broadvisionsecuritysolutions@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <a class="whatsapp-fab" href="https://wa.me/919920879301" target="_blank" aria-label="Message on WhatsApp">💬</a>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+
+
+<!-- FILE: assets/css/style.css -->
+:root{
+  --bg:#ffffff;
+  --fg:#0f1724;
+  --muted:#6b7280;
+  --accent:#0ea5a4; /* teal-ish accent */
+  --accent-2:#0b74ff; /* secondary blue */
+  --max-width:1100px;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:var(--fg);background:var(--bg)}
+.container{max-width:var(--max-width);margin:0 auto;padding:28px}
+.site-header{background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.7));position:sticky;top:0;z-index:40;border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg)}
+.logo{height:44px;width:44px;object-fit:contain;border-radius:8px;background:#f3f4f6;padding:6px}
+.brand-text{font-weight:700}
+.nav{display:flex;gap:18px;align-items:center}
+.nav a{color:var(--fg);text-decoration:none;padding:8px}
+.nav .cta{background:var(--accent);color:white;padding:8px 12px;border-radius:8px}
+.nav-toggle{display:none;background:none;border:0;font-size:20px}
+
+.hero{padding:44px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+.hero h1{font-size:28px;margin:0 0 12px}
+.lead{color:var(--muted);line-height:1.5}
+.hero-image img{width:100%;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,36,0.08)}
+.hero-cta{display:flex;gap:12px;margin-top:18px}
+.btn{display:inline-block;text-decoration:none;padding:10px 16px;border-radius:10px;border:1px solid transparent}
+.btn.primary{background:var(--accent);color:white}
+.btn.ghost{background:transparent;border-color:#e6eef0}
+.quick-stats{display:flex;gap:16px;margin-top:20px;list-style:none;padding:0}
+.quick-stats li{background:#f8fafb;padding:10px 14px;border-radius:10px}
+
+.why{padding:36px 0}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature{background:#fff;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,36,0.03)}
+
+.services-preview{padding:36px 0}
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.svc{background:#fff;padding:16px;border-radius:10px}
+.small-note{margin-top:8px;color:var(--muted)}
+
+.testimonials{padding:18px 0}
+.trusted-logos{display:flex;gap:12px}
+.logo-item{background:#f3f7f9;padding:12px;border-radius:8px}
+
+.contact-cta{background:#f8fafb;padding:28px;border-radius:12px;margin:36px 0}
+.contact-actions{display:flex;gap:12px}
+
+.site-footer{background:#fff;padding:28px 0;border-top:1px solid #eee}
+.footer-grid{display:grid;grid-template-columns:1fr 220px 200px;gap:18px}
+.footer-bottom{padding-top:18px;text-align:center;color:var(--muted)}
+.footer-nav a{display:block;color:var(--fg);text-decoration:none;padding:6px 0}
+
+.whatsapp-fab{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;width:54px;height:54px;border-radius:999px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:22px;box-shadow:0 8px 20px rgba(14,165,164,0.18)}
+
+/* contact page */
+.contact-page .contact-grid{display:grid;grid-template-columns:360px 1fr;gap:20px}
+.contact-card{background:#fff;padding:18px;border-radius:12px}
+.contact-form{background:#fff;padding:18px;border-radius:12px}
+.contact-form label{display:block;margin-bottom:10px}
+.contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef0}
+.form-note{color:var(--muted);font-size:13px;margin-top:8px}
+
+/* responsive */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .features-grid{grid-template-columns:1fr}
+  .services-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .nav{display:none}
+  .nav-toggle{display:block}
+  .contact-page .contact-grid{grid-template-columns:1fr}
+}
+
+
+/* small header variant */
+.site-header.small{position:relative}
+
+
+/* utility */
+.container.small{padding:16px}
+
+
+<!-- FILE: assets/js/script.js -->
+(function(){
+  // Simple script: year, mobile nav toggle, form success handling
+  document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());
+
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.nav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      if(nav.style.display === 'flex') nav.style.display = 'none'; else nav.style.display = 'flex';
+    });
+  }
+
+  var form = document.getElementById('quoteForm');
+  if(form){
+    form.addEventListener('submit', function(e){
+      // Allow default submission to Web3Forms; show a quick message for UX
+      var btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true; btn.textContent = 'Sending...';
+      setTimeout(function(){ btn.textContent = 'Sent'; }, 2000);
+    });
+  }
+})();
+
+
+<!-- FILE: assets/img/readme.txt -->
+Please replace the placeholder images:
+- logo-placeholder.png — your logo (44x44 recommended)
+- hero-security.jpg — hero image (1200x800 recommended)
+- favicon.png — 32x32
+
+
+<!-- End of files -->
